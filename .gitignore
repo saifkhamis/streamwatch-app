@@ -1,0 +1,17 @@
+# Credentials — never commit the real .env
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Docker volumes
+timescale_data/
+
+# OS
+.DS_Store

@@ -1,0 +1,8 @@
+{
+  "short_name": "StreamWatch",
+  "name": "StreamWatch - Real-time Analytics",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#030712",
+  "background_color": "#030712"
+}
